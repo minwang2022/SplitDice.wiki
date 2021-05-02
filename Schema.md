@@ -21,8 +21,8 @@
 | column name | data type | details |
 | ----------- | ----------- |----------- |
 | id | integer | not null, primary key |
-| user_id | integer | not null |
-| friend_id | integer | not null |
+| user_id | integer | not null, foreign key |
+| friend_id | integer | not null, foreign key  |
 | created_at | dateTime | not null |
 | updated_at | dateTime | not null |
 
@@ -35,7 +35,7 @@
 | id | integer | not null, primary key |
 | expense | float | not null|
 | body | string | not null|
-| author_id | integer | not null|
+| author_id | integer | not null, foreign key |
 | expense_date | date | not null|
 | share | integer | not null|
 | paid | boolean | default: false|
@@ -50,7 +50,7 @@
 | ----------- | ----------- |----------- |
 | id | integer | not null, primary key |
 | split_amount | float | not null|
-| receiver_id | integer | not null|
+| receiver_id | integer | not null, foreign key|
 | receiver_paid | boolean | default: false|
 | created_at | dateTime | not null |
 | updated_at | dateTime | not null |
