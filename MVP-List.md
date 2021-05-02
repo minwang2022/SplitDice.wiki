@@ -8,8 +8,8 @@ SplitDice is a clone of SplitWise - a simple app to keep track of your shared ex
  * at the signup page, user would needed to provide basic information
  * Appropriate error messages will appear after user submitting the form with name and email address remains on the input bar and password erased. 
  * After successfully sign up the account, direct user to Welcome page where user should be provided to add new event or skip setup and redirect to the user dashboard
- *require Login for user dashboard features
- *external links to comments and footnotes
+ * require Login for user dashboard features
+ * external links to comments and footnotes
  
 **3. User Dashboard (2 days)**
  * user can add an expense and share expenses by adding other users
