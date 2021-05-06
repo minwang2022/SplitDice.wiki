@@ -33,6 +33,7 @@
 | column name | data type | details |
 | ----------- | ----------- |----------- |
 | id | integer | not null, primary key |
+| belong_to_group_id | integer | not null, foreign key |
 | expense | float | not null|
 | description | string | not null|
 | category | string | not null|
