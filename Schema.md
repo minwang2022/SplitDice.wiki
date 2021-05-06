@@ -35,6 +35,7 @@
 | id | integer | not null, primary key |
 | expense | float | not null|
 | description | string | not null|
+| category | string | not null|
 | note | string | not null|
 | author_id | integer | not null, foreign key |
 | expense_date | date | not null|
