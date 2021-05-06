@@ -80,8 +80,8 @@
 | column name | data type | details |
 | ----------- | ----------- |----------- |
 | id | integer | not null, primary key |
-| group_id | string | not null, foreign_key|
-| group_member_id | string | not null, foreign_key|
+| group_id | integer | not null, foreign_key|
+| group_member_id | integer | not null, foreign_key|
 | created_at | dateTime | not null |
 | updated_at | dateTime | not null |
 
@@ -93,7 +93,8 @@
 | ----------- | ----------- |----------- |
 | id | integer | not null, primary key |
 | comment | string | not null|
-| expense_id | string | not null, foreign_key|
+| author_id | integer | not null, foreign_key|
+| expense_id | integer | not null, foreign_key|
 | created_at | dateTime | not null |
 | updated_at | dateTime | not null |
 
